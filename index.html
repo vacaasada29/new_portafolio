@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio | Junior Niño Ponce</title>
+  <link rel="icon" href="./img/logo_con_fondo.png">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/commom.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+  <!--  -->
+
+  <!-- barra de navegacion -->
+  <div class="section-nav">
+    <nav class="nav-content section-content">
+      <div class="nav-logo">
+        <a href="#"><img class="nav-logo-img" src="./img/logo_con_fondo.png" alt=""></a>
+      </div>
+
+      <ul class="nav-list">
+        <button class="fas fa-times" id="menu-close-button"></button>
+        <li class="nav-item">
+          <a class="nav-link" href="#inicio">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./proyectos.html">Proyectos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </li>
+      </ul>
+      <button class="fas fa-bars" id="menu-open-button"></button>
+    </nav>
+  </div>
+
+  <main>
+  <!-- header -->
+    <header id="inicio" class="section-header">
+      <div class="header-sombra"></div>
+      <div class="section-content">
+        <div class="header-presentacion">
+          <p class="header-presentacion-saludo">Hola, soy</p>
+          <div class="header-presentacion-nombre">
+            <h1>
+              Junior Niño Ponce
+            </h1>
+          </div>
+
+          <div class="header-presentacion-especialidad">
+            <p class="soy">y soy <span>Desarrollador FrontEnd developer</span></p>
+          </div>
+
+          <div class="header-presentacion-description">
+            <p>
+              Formación en desarrollo front-end con HTML, CSS, JavaScript y React, creación de interfaces responsivas, y manejo de Git/GitHub para control de versiones.
+            </p>
+          </div>
+        </div>
+
+        <div class="header-image">
+          <img src="./img/img_personal.webp" alt="">
+        </div>
+      </div>
+    </header>
+
+    <!-- section tecnologias que uso -->
+    <section class="section-tecnologias">
+      <div class="section-content">
+        <div>
+          <div class="tecnologia__nombre-html">
+            <i class="fa-brands fa-html5"></i>
+            <p>HTML</p>
+          </div>
+        </div>
+        <div> 
+          <div class="tecnologia__nombre-css">
+            <i class="fa-brands fa-css3-alt"></i>
+            <P>CSS</P>
+          </div>
+        </div>
+        <div>
+          <div class="tecnologia__nombre-js">
+            <i class="fa-brands fa-js"></i>
+            <P>JavaScript</P>
+          </div>
+        </div>
+        <div>
+          <div class="tecnologia__nombre-react">
+            <i class="fa-brands fa-react"></i>
+            <p>React JS</p>
+          </div>
+        </div>
+        <div>
+          <div class="tecnologia__nombre-git">
+            <i class="fa-brands fa-git-alt"></i>
+            <p>GIT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section donde me contactaran -->
+    <section id="contacto" class="section-contact">
+      <h2 class="section-title">Contactame</h2>
+      <div class="section-content">
+        <div class="contact-info">
+          <h2>¡Trabajemos juntos!</h2>
+
+          <p>Siempre me interesan nuevas oportunidades y proyectos emocionantes. Si tienes alguna pregunta o simplemente quieres saludar, ¡no dudes en contactarme!</p>
+
+          <a href="mailto:juniorninoponce@gmail.com"><i class="bi bi-envelope-at-fill"></i>juniorninoponce@gmail.com</a>
+          <a href="tel:+51996363687"><i class="bi bi-telephone-outbound-fill"></i>+51 996-363-687</a>
+          <a href="#" download=""><i class="fas fa-file-alt"></i>Descargar CV</a>
+          <div>
+            <a target="_blank" rel="noopener noreferrer nofollow" href="https://github.com/vacaasada29"><i class="bi bi-github"></i></a>
+            <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.linkedin.com/in/junior-ni%C3%B1o-ponce-022b292a8/"><i class="bi bi-linkedin"></i></a>
+            <a target="_blank" rel="noopener noreferrer nofollow" href="tel:+51996363687"><i class="bi bi-whatsapp"></i></a>
+            <a target="_blank" rel="noopener noreferrer nofollow" href="https://www.instagram.com/junior2ponce2005/?__pwa=1"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+
+        <form autocomplete="off" class="contact__form" action="https://formsubmit.co/juniorninoponce@gmail.com" method="post">
+          <div class="form__group input">
+            <input type="text" name="nombre" id="nombre" placeholder="" required>
+            <label for="nombre">Nombre</label>
+          </div>
+          <div class="form__group input">
+            <input type="text" name="telefono" id="telefono" placeholder="" required>
+            <label for="telefono">Telefono</label>
+          </div>
+          <div class="form__group input">
+            <input type="email" name="Email" id="email" placeholder="" required>
+            <label for="email">Correo</label>
+          </div>
+          <div class="form__group textarea">
+            <textarea rows="5"  name="mensaje" id="mensaje" placeholder="" required></textarea>
+            <label for="mensaje">Mensaje</label>
+          </div>
+          <div class="form__group input btn">
+            <button type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- section footer -->
+  <footer class="section-footer">
+    <div class="section-content">
+      <div class="subir">
+        <a href="#"><i class="bi bi-caret-up-fill"></i></a>
+      </div>
+      <div class="contact-footer">
+        <div>
+          <h3>Contacto</h3>
+          <a href="mailto:juniorninoponce@gmail.com"><i class="bi bi-envelope-at-fill"></i>juniorninoponce@gmail.com</a>
+          <a href="tel:+51996363687"><i class="bi bi-telephone-outbound-fill"></i>+51 996-363-687</a>
+          <a href="#" download=""><i class="fas fa-file-alt"></i>Descargar CV</a>
+        </div>
+
+        <div>
+          <h3>Redes sociales</h3>
+          <a href="https://www.linkedin.com/in/junior-ni%C3%B1o-ponce-022b292a8/"><i class="bi bi-linkedin"></i>Linkedin</a>
+          <a href="https://www.instagram.com/junior2ponce2005/?__pwa=1"><i class="bi bi-instagram"></i>Instagran</a>
+          <a href="https://www.tiktok.com/@ponce_junior2"><i class="fa-brands fa-tiktok"></i>Tik Tok</a>
+        </div>
+      </div>
+      <div>
+        <p>&copy; Junio Niño Ponce, todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

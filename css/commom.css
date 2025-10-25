@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital@0;1&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Mono", monospace;
+}
+
+:root {
+  /* color */
+  --white-color: rgb(255, 240, 197);
+  --dark-color: #ffb246;
+  --primary-color: #0b0f2b;
+  --secundary-color: #2d1a47;
+
+  /* font-size */
+  --font-size-s: 0.9rem;
+  --font-size-n: 1rem;
+  --font-size-m: 1.12rem;
+  --font-size-l: 1.5rem;
+  --font-size-xl: 2rem;
+  --font-size-xxl: 2.3rem;
+
+  /* font-weight */
+  --font-weight-normal: 400;
+  --font-weight-bold: 900;
+
+  /* border-radius */
+  --border-radius-s: 8px;
+  --border-radius-m: 30px;
+  --border-radius-circle: 50%;
+
+  /* site max width */
+  --site-max-width:1300px;
+}
+
+.section-content {
+  max-width: var(--site-max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.show-mobile-menu .section-nav::before {
+  content: "";
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  backdrop-filter: blur(3px);
+  background-color: rgba(0,0,0,0.7);
+  z-index: 20;
+  overflow: hidden;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+.section-nav {
+  background-color: var(--primary-color);
+  height: 70px;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  z-index:10;
+}
+
+.section-nav .nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.section-nav .nav-content > * {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.section-nav .nav-content .nav-logo img {
+  width: 50px;
+}
+
+.section-nav .nav-content .nav-logo p {
+  font-family: "Orbitron", sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-m);
+  color: var(--dark-color);
+}
+
+.section-nav .nav-content .nav-list a,
+.section-nav .nav-content .nav-list button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--dark-color);
+  transition: .3s linear;
+  padding: .5rem .8rem;
+  border-radius: var(--border-radius-m);
+}
+
+.section-nav .nav-content .nav-list a:hover,
+.section-nav .nav-content .nav-list a:active,
+.section-nav .nav-content .nav-list button:hover,
+.section-nav .nav-content .nav-list button:active {
+  color: var(--primary-color);
+  font-weight: bold;
+  background-color: var(--dark-color);
+}
+
+.nav-content :is(#menu-close-button, #menu-open-button) {
+  display: none;
+}
+/* media querys max-width 900px */
+@media screen and (max-width:900px) {
+  .nav-content :is(#menu-close-button, #menu-open-button) {
+    font-size: 1.3rem;
+    display: block;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  .nav-content #menu-close-button {
+    position: absolute;
+    right: 30px;
+    top: 30px;
+  }
+
+  .nav-content #menu-open-button {
+    color: var(--white-color);
+    
+  }
+
+  .nav-content .nav-list {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 300px;
+    height: 100%;
+    background-color: var(--white-color);
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 100px;
+    left: -300px;
+    transition: 1s ease;
+    z-index: 500;
+  } 
+
+  body.show-mobile-menu .nav-content .nav-list {
+    left: 0;
+  }
+
+  .section-nav .nav-content .nav-list .nav-item {
+    width: 100%;
+  }
+
+  .section-nav .nav-content .nav-list a,
+  .section-nav .nav-content .nav-list button {
+    font-size: 1.3rem;
+    display: block;
+    margin-top: 17px;
+    color: var(--primary-color);
+  }
+}
+
+.section-title {
+  color: var(--dark-color);
+  font-family: "Orbitron", sans-serif;
+  font-size: var(--font-size-xl);
+  padding: 50px 0 20px;
+  position: relative;
+  display: inline;
+  text-align: center;
+}
+
+.section-title::before {
+  content: "";
+  width: 100px;
+  height: 7px;
+  border-radius: var(--border-radius-m);
+  background-color: var(--white-color);
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
